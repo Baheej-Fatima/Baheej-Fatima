@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Baheej-Fatima&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile views" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Baheej Fatima</h1>
@@ -8,13 +8,13 @@
 <h3 align="center">AI Engineering Student | Machine Learning Enthusiast | Building Intelligent Solutions</h3>
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/baheej-fatima-b2881732a/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
   <a href="https://baheej-portfolio-website.lovable.app">
     <img src="https://img.shields.io/badge/Portfolio-Explore%20My%20Work-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <a href="https://github.com/Baheej-Fatima">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
   </a>
 </p>
@@ -96,7 +96,7 @@
 | 🎓 Student Grade Management System | Academic project exploring system development using Assembly Language. |
 | 🧠 Machine Learning Projects | Hands-on experimentation with supervised and unsupervised learning algorithms. |
 
-👉 **[Explore My Repositories](https://github.com/YOUR_GITHUB_USERNAME?tab=repositories)**
+👉 **[Explore My Repositories](https://github.com/Baheej-Fatima?tab=repositories)**
 
 ## 💼 Internship Experience
 
@@ -134,12 +134,12 @@ Focused on gaining practical experience, improving technical problem-solving ski
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Baheej-Fatima&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Baheej-Fatima&layout=compact&theme=tokyonight&hide_border=true" height="170" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=Baheej-Fatima&theme=tokyonight&hide_border=true" />
 </p>
 
 ## 🤝 Let's Connect
