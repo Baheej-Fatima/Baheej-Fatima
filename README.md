@@ -145,7 +145,7 @@ Focused on gaining practical experience, improving technical problem-solving ski
 ## 🤝 Let's Connect
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/baheej-fatima-b2881732a/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
   <a href="https://baheej-portfolio-website.lovable.app">
